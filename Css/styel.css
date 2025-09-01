@@ -1,0 +1,660 @@
+
+
+*{
+    box-sizing: border-box;
+       margin: 0;
+    padding: 0;
+ 
+}
+
+body{
+    margin: 0 auto ;
+    font-weight: 400;
+}
+:root{
+    --main-color: #1C1C1C; 
+}
+
+h2,h4,h5,h6 {
+    font-family: "Montserrat", sans-serif;
+}
+
+#services h3,
+#Portfolio h3,
+#Testimonials h3,
+#team h3,
+#contact h3
+{
+    font-weight: 900;
+    font-size: 42px;
+    position: relative;
+    display: inline-block;
+    z-index: 5;
+  
+}
+
+#services h3::after,
+#Portfolio h3::after,
+#Testimonials h3::after,
+#team h3::after,
+#contact h3::after
+{
+    content: "";
+    height: 30px;
+    width: 100%;
+    bottom: -8px;
+    left: 0;
+    background-image: url(../imgs/dots.png);
+    background-repeat: repeat;
+    position: absolute;
+    z-index: -1;
+}
+
+
+
+/* ***********************start nav******************************* */
+.navbar{
+    background-color: white;
+    box-shadow: 0px 30px 50px rgba(0, 0, 0, 0.05);
+    transition: all 0.4s;
+}
+
+.navbar-expand-lg .navbar-nav .nav-link,.navbar .navbar-brand{
+   color: var( --main-color) !important ;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.navbar .navbar-brand{
+    padding-left: 3.5rem;
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: 1px;
+
+}
+
+.navbar a, .navbar a:active {
+    /* transition: 0.3s; */
+    letter-spacing: 0.4px;
+    position: relative;
+    color: #fff; 
+}
+
+
+.navbar .nav-item .active{
+    color: #fff;
+}
+
+.navbar ul li a:before  {
+    content: "";
+    position: absolute;
+    top: 95%;
+    left: 6px;
+    width: 0;
+    height: 2px;
+    background-color: #222;
+    transition: all .5s;
+    color:#fff;
+    opacity: 0;
+}
+
+.navbar li:hover>a:before, .navbar .active:before, .navbar .nav-item a {
+    opacity: 1;
+    width: 85%;
+    color: #222;
+}
+
+/* *******************************end nav******************************************** */
+/* **************************************start home*********************************************** */
+.home{
+    height: 100vh;
+    background-image:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)) ,url(../imgs/bg.jpg);
+    background-position: 0px 0px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment:scroll;
+    overflow: auto;
+}
+.home-title{
+       padding-top: 61px;
+}
+.home h1{
+    font-size:50px ;
+    font-weight:800 ;
+    color: rgb(255, 255, 255);
+    line-height: 55px;
+}
+.home .home-title h3{
+      font-size: 62px;
+      font-weight: 100;
+    color: rgb(255, 255, 255);
+    line-height: 72px;
+}
+.home .home-title h3::after{
+    content: "";
+    animation: typing 5s infinite alternate linear ;
+    font-weight: 400 ;
+}
+.home .home-media{
+    margin-top: 50px;
+
+}
+.home .home-icons{
+    width: 35px;
+    height: 35px;
+    transition: all 0.5s ease;
+
+}
+
+@keyframes typing {
+    0%{content:" |"}
+    1%{content:"L|"}
+    2%{content:"La|"}
+    3%{content:"Lar|"}
+    4%{content:"Larr|"}
+    5%{content:"Larry|"}
+    6%{content:"Larry |"}
+    7%{content:"Larry D|"}
+    8%{content:"Larry Da|"}
+    9%{content:"Larry Dan|"}
+    10%{content:"Larry Dani|"}
+    11%{content:"Larry Danie|"}
+    12%{content:"Larry Daniel|"}
+    13%{content:"Larry Daniels|"}
+    20%{content:"Larry Daniel|"}
+    21%{content:"Larry Danie|"}
+    22%{content:"Larry Dani|"}
+    23%{content:"Larry Dan|"}
+    24%{content:"Larry Da|"}
+    25%{content:"Larry D|"}
+    26%{content:"Larry |"}
+    27%{content:"Larry|"}
+    28%{content:"Larr|"}
+    29%{content:"Lar|"}
+    30%{content:"La|"}
+    31%{content:"L|"}
+    32%{content:"|"}
+    39%{content:"D|"}
+    40%{content:"De|"}
+    40%{content:"Dev|"}
+    42%{content:"Deve|"}
+    43%{content:"Devel|"}
+    44%{content:"Develo|"}
+    45%{content:"Develop|"}
+    46%{content:"Develope|"}
+    47%{content:"Developer|"}
+    54%{content:"Develope|"}
+    55%{content:"Develop|"}
+    56%{content:"Develo|"}
+    57%{content:"Devel|"}
+    58%{content:"Deve|"}
+    59%{content:"Dev|"}
+    60%{content:"De|"}
+    61%{content:"D|"}
+    62%{content:"|"}
+    69%{content:"D|"}
+    70%{content:"De|"}
+    71%{content:"Des|"}
+    72%{content:"Desi|"}
+    73%{content:"Desig|"}
+    74%{content:"Design|"}
+    75%{content:"Designe|"}
+    76%{content:"Designer|"}
+    83%{content:"Designe|"}
+    84%{content:"Design|"}
+    885%{content:"Desig|"}
+    86%{content:"Desi|"}
+    87%{content:"Des|"}
+    88%{content:"De|"}
+    89%{content:"D|"}
+    100%{content:"|"}
+       
+    
+}
+/* ************************************end-home************************************ */
+/* ************************************start about******************************************* */
+#about{
+  padding: 7rem 0;
+}
+#about .about-img{
+    padding: 0 0 0 30px;
+    position: relative;
+}
+
+
+#about .about-img img{
+    width: 100%;
+}
+
+#about .about-img:after {
+    content: "";
+    height: 80%;
+    width: 80%;
+    position: absolute;
+    bottom: -30px;
+    left: 0px;
+    background-image: url(../imgs/dots.png);
+    background-repeat: repeat;
+    z-index: -1;
+}
+
+#about .about-content h3 {
+    font-weight: 800;
+    margin-bottom: 5px;
+}
+
+#about .about-content .title {
+    color: #999;
+    text-transform: uppercase;
+      margin-bottom: 20px;
+    letter-spacing: 2px;
+  
+
+}
+
+#about p {
+    line-height:24px;
+    margin: 0;
+    font-size: 16px;
+    color: #748182;
+    letter-spacing: 0.1px;
+    font-weight: 400;
+}
+
+#about .progress-bar{
+    background-color: var(--main-color);
+}
+
+#about .download,#contact .submit {
+    background-color: var(--main-color);
+    color: #eee;
+    transition: all 0.5s;
+}
+
+#about .download:hover,#contact .submit:hover {
+
+    background-color: transparent;
+    color: #343434;
+}
+
+#about .btn-group a{
+    padding: 10px 30px;
+    border: 1px solid #1c1c1c;
+    border-radius: 5px;
+    font-size: 13px;
+    transition: all 0.5s;
+}
+/* *****************************end about************************************ */
+/* ********************************start services************************************* */
+#services{
+    padding: 7rem 0;
+ background-color: #F7F7F7;
+
+}
+#services .row{
+    margin-left: 3.5rem;
+    margin-right: 3.5rem;
+}
+#services h3{
+    margin-bottom: 4.5rem;
+}
+#services .services-card{
+    padding: 35px 20px;
+    background-color: #fff;
+    margin-bottom: 30px;
+    border-radius: 5px;
+     box-shadow: 0px 10px 30px -8px rgba(0, 0, 0, 0.1);
+}
+#services .icon-circle{
+     font-size: 30px;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+     line-height: 70px;
+    background: #f4f4f4;
+    border-radius: 50%;
+    transition: all 0.5s;
+    margin-bottom: 10px;
+}
+#services .services-content .titl-1{
+    font-size: 18px;
+    font-weight: 800;
+    color: rgb(52, 52, 52);
+    line-height: 20px;
+     margin-bottom: 15px;
+
+
+}
+#services .services-content .titl-2 {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #748182;
+    font-weight: 400;
+}
+#services .services-card:hover .icon-circle {
+    background-color: #1C1C1C;
+    color: #eee;
+        transition: all 0.5s ease;
+  }
+  
+  /* **************************************************end services******************************************************* */
+  /* ****************************************************start Portfolio.*************************************************************** */
+  #Portfolio{
+   padding: 7rem 0;
+  }
+  #Portfolio h3{
+    margin-bottom: 4.5rem;
+}
+#Portfolio .img-portfolio img{
+  width: 100%;
+}
+  #Portfolio .Portfolio-card{
+    position: relative;
+    text-align: center;
+  }
+
+#Portfolio .Portfolio-card .layer-portfolio p{
+    font-size: 15px;
+    letter-spacing: 1px;
+    color:black;
+    transform: translateY(-20px);
+    transition: 0.2s;
+}
+
+#Portfolio .layer-portfolio{
+   position: absolute;
+    top: 7px;
+    left: 7px;
+    right: 7px;
+    bottom:7px;
+    background-color: #fdfdfd;
+    z-index: 55;
+    transition: all 0.5s;
+    overflow: hidden;
+   opacity: 0;
+
+}
+ #Portfolio .Portfolio-card:hover .layer-portfolio{
+     transition: all 0.5s;
+    opacity: 1;
+
+ }
+#Portfolio .Portfolio-card .icon-layer .icon-in{
+    color: #1C1C1C;
+} 
+#Portfolio .icon-layer{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #1c1c1c;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: 0.5s;
+}
+#Portfolio .icon-layer:hover{
+     background-color:  #fdfdfd;  
+ }
+ #Portfolio .layer-icon{
+  transform: translateY(20px);
+    transition: 0.2s;
+ }
+  #Portfolio .Portfolio-card:hover .layer-portfolio .layer-icon{
+    transform: translateY(0);
+  }
+    #Portfolio .Portfolio-card:hover .layer-portfolio p{
+        transform: translateY(0);
+    }
+ #Portfolio .icon-layer:hover .icon-in{
+    color: #1C1C1C !important;
+ }    
+ #Portfolio .nav-pills .nav-link{
+    color: #222 ;   
+    margin: 8px 16px;
+    padding: 0;
+    font-weight: 700;
+    position: relative;
+}
+ #Portfolio .nav-pills .nav-link::after{
+    content: "";
+    display: block;
+    width: 0;
+    height: 2px;
+    background: #000;
+    transition: width 0.3s ease-in-out; 
+}
+ #Portfolio .nav-pills .nav-link.active{
+    color: #222;
+    position: relative;
+    background-color: transparent;
+   
+}
+ #Portfolio .nav-pills .nav-link.active::after{
+    width: 100%;
+
+}
+ #Portfolio .fit-content{
+    width: fit-content;
+}
+/* ******************************************************************************************** */
+#Testimonials{
+    padding: 5.5rem 0;
+ background-color: #F7F7F7;
+}
+
+#Testimonials .carousel-indicators{
+    padding-bottom: 7rem;
+}
+#Testimonials .card-inner {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    margin: 30px auto 25px;
+        
+}
+#Testimonials p {
+    line-height: 1.6;
+    letter-spacing: 0.8px;
+    margin: 0;
+    font-size: 17px;
+    font-weight: 500;
+    color: rgb(116, 129, 130);
+    font-family: 'Poppins, sans-serif';
+    word-spacing: 1px;
+}
+
+#Testimonials h6 {
+    font-size: 17px;
+    font-weight: 600;
+    margin: 30px 0 5px;
+    color: #333333;
+}
+
+#Testimonials .carousel-item span {
+    font-size: 13px;
+    font-weight: 600;
+    color: #888;
+    letter-spacing: 0.4px;
+    padding-top: 30px;
+}
+#Testimonials .carousel-indicators [data-bs-target]{
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #968c8c;
+}
+
+#Testimonials .carousel-indicators button.active:hover,#Testimonials .carousel-indicators button:hover {
+    background-color: #645f5f;
+}
+/* *********************************************************************************************************** */
+/* *****************************************************start count********************************************************** */
+#count{
+    padding: 6rem 0rem;
+}
+.count .row{
+     margin-left: 3.5rem;
+    margin-right: 3.5rem;
+}
+#count .count-content i{
+    font-size: 30px;
+    padding-bottom: 1.5rem;
+}
+#count .count-content h3{
+    font-size: 30px;
+    font-weight: 900;
+    color: rgb(52, 52, 52);
+     padding-bottom: 1rem;
+}
+#count .count-content p{
+    font-size:15px ;
+    font-weight: 700;
+    line-height: 24px;
+    color: rgb(116, 129, 130);
+}
+/* **************************************************************end count******************************************************************** */
+#team {
+     padding: 6rem 0rem;
+     background-color: #F7F7F7;
+}
+#team .team-card .icons{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #000;
+    color: #fff;
+    padding-top: 1px;
+     border: 1px solid #000;
+     font-size: 26px;
+}
+#team .team-img img{
+    width: 100%;
+    transition: all 0.4s ease;
+}
+#team .row{
+      margin-left: 3.5rem;
+     margin-right: 3.5rem; 
+}
+#team .team-card{
+    padding-top: 6rem;
+     margin-bottom: 10px;
+}
+#team .team-img{
+  position: relative;
+   overflow: hidden;
+}
+#team .team-card .layer-team{
+    position: absolute;
+    top: 5px;
+    left: 5px;
+    right: 5px;
+    bottom: 5px;
+    background-color: rgba(255, 255, 255, 0.95);
+    opacity: 0;
+    transform: rotateY(180deg) scale(0.5, 0.5);
+    transition: all 0.5s;
+}
+#team .team-card:hover .layer-team{
+    opacity: 1;
+      transform: rotateY(0deg) scale(1, 1);
+    transition: all 0.5s;
+}
+#team .team-img:hover img{
+   transform: scale(1.2);
+}
+#team .team-card .icons:hover{
+    background-color: #f4f4f4;
+    color: #000;
+}
+#team .team-card .team-content{
+    background-color: #5B5B5B;
+    color: #fff;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+#team .team-card .team-content span{
+    font-size: 25px;
+    font-weight: 500;
+  margin-bottom: 10px;
+}
+#team .team-card .team-content h4{
+    text-transform: uppercase;
+     font-size: 24px;
+    font-weight: 700;
+}
+/* *****************************************************end team************************************************** */
+/* ************************************************************start Contact Us******************************************************* */
+#contact{
+      padding: 7rem 0;
+}
+#contact .row{
+    margin-left: 4.5rem;
+    margin-right: 4.5rem;
+
+}
+#contact .contact-content .contact-icon{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #F4F4F4;
+    color: #000;
+    font-size: 28px;
+    text-align: center;
+    padding-top: 10px;
+      display: inline-block;
+      margin-bottom: 20px;
+      transition: all 0.5s;
+}
+#contact .contact-content h6{
+    font-size: 16px;
+   font-weight: 800;
+    color: rgb(51, 52, 52);
+}
+#contact .contact-content p{
+    font-size: 16px;
+    font-weight: 400;
+    color: rgb(116, 129, 130);
+    line-height: 24px;
+}
+#contact .contact-content .contact-icon:hover{
+    background-color: #000;
+    color: #fff;
+}
+#contact .input{
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 0;
+     background: #f4f4f4;
+     outline: none !important
+
+}
+#contact form{
+    margin-left: 4.5rem;
+    margin-right: 4.5rem;
+}
+#contact button{
+    align-items: start;
+    background-color:black;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 400;
+    width: fit-content;
+    margin-left: 5px;
+}
+#contact button:hover{
+    background-color: #FFFFFF;
+    color: #000;
+    transition: 0.5s;
+}
+
+/* *************************************************start footer********************************************** */
+footer{
+    color: rgb(116, 129, 130);
+    font-size: 14px;
+    font-weight: 400;
+    text-align: center;
+    background-color: #1C1C1C;
+   
+}
